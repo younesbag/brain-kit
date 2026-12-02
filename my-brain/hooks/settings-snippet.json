@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"<FULL_PATH_TO_my-brain>/hooks/session-start.js\""
+          }
+        ]
+      }
+    ]
+  }
+}
